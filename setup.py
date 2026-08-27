@@ -8,5 +8,6 @@ setup(
     author_email="fzenke@gmail.com",
     license="MIT",
     packages=find_packages(),
+    package_data={"stork.periodic_reset": ["README.md", "assets/*.png"]},
     zip_safe=False,
 )
